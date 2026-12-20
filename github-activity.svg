@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="649" viewBox="0 0 900 649" role="img" aria-labelledby="overview-title overview-desc">
   <title id="overview-title">Sri Charan Varanasi – GitHub overview</title>
-  <desc id="overview-desc">Public GitHub activity through 20 Dec 2026. 336 contributions, 50 active days, 18-day longest streak, and 131 public repositories excluding this profile repo. Top primary languages by repository: TypeScript 88, JavaScript 10, Python 9.</desc>
+  <desc id="overview-desc">Public GitHub activity through 20 Dec 2026. 341 contributions, 50 active days, 18-day longest streak, and 131 public repositories excluding this profile repo. Top primary languages by repository: TypeScript 88, JavaScript 10, Python 9.</desc>
   <defs>
     <radialGradient id="background" cx="3%" cy="3%" r="94%">
       <stop offset="0%" stop-color="#112a23" />
@@ -25,7 +25,7 @@
   <path d="M42 220 L857 220" fill="none" stroke="#2b5949" />
   <path d="M313 245 L313 311" fill="none" stroke="#2b5949" />
   <path d="M586 245 L586 311" fill="none" stroke="#2b5949" />
-  <text x="43" y="281" fill="#eaf4ef" font-family="system-ui, sans-serif" font-size="47" font-weight="700" text-anchor="start" id="contribution-count">336</text>
+  <text x="43" y="281" fill="#eaf4ef" font-family="system-ui, sans-serif" font-size="47" font-weight="700" text-anchor="start" id="contribution-count">341</text>
   <text x="44" y="307" fill="#a0b5af" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">Contributions</text>
   <text x="341" y="281" fill="#eaf4ef" font-family="system-ui, sans-serif" font-size="47" font-weight="700" text-anchor="start" id="active-day-count">50</text>
   <text x="342" y="307" fill="#a0b5af" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">Active days</text>
@@ -497,9 +497,9 @@
     <polygon points="797.4,287.2 809.6,287.7 804.7,294.2 792.5,293.7" fill="#263544" />
     <polygon points="791.8,294.8 804.0,295.3 799.1,301.9 786.9,301.4" fill="#263544" />
     <polygon points="786.3,302.5 798.5,303.0 793.6,309.5 781.4,309.0" fill="#263544" />
-    <polygon points="829.1,259.9 841.3,260.4 841.3,264.4 829.1,263.9" fill="#1b4932" />
-    <polygon points="846.2,253.9 841.3,260.4 841.3,264.4 846.2,257.9" fill="#1c3d2b" />
-    <polygon points="834.0,253.4 846.2,253.9 841.3,260.4 829.1,259.9" fill="#266246" />
+    <polygon points="829.1,251.9 841.3,252.4 841.3,264.4 829.1,263.9" fill="#237b49" />
+    <polygon points="846.2,245.9 841.3,252.4 841.3,264.4 846.2,257.9" fill="#275f3b" />
+    <polygon points="834.0,245.4 846.2,245.9 841.3,252.4 829.1,251.9" fill="#34b46e" />
   </g>
   <text x="43" y="535" fill="#a0b5af" font-family="system-ui, sans-serif" font-size="12" font-weight="400" text-anchor="start" id="public-repo-count">131 public repositories · excludes this profile repo</text>
   <text x="858" y="535" fill="#a0b5af" font-family="system-ui, sans-serif" font-size="12" font-weight="400" text-anchor="end">GitHub contribution intensity</text>
