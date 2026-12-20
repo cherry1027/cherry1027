@@ -1,14 +1,8 @@
-# Sri Charan Varanasi
-
-**Software Engineer · AI Data Pipelines · Machine Learning**
+[![Sri Charan Varanasi – GitHub overview. Public GitHub activity snapshot from 20 December 2026. 360 contributions, 59 active days, 18-day longest streak, and 131 public repositories excluding this profile repo. Top three primary languages by repo count: TypeScript 88, JavaScript 10, Python 9.](github-activity.svg)](https://github.com/cherry1027#js-contribution-activity-description)
 
 I work on AI data pipelines and machine learning reliability. I contribute to an AI data pipelines project with Hewlett Packard Enterprise. I spent one year and two months as a Software Engineer at DigitAI and worked on machine learning and IoT at Vocify AB.
 
 [LinkedIn](https://www.linkedin.com/in/sri-charan-varanasi-8aa004214/) · [Public repositories](https://github.com/cherry1027?tab=repositories&type=public)
-
-## GitHub activity
-
-[![Public GitHub snapshot on 20 Dec 2026: 360 contributions, 59 active days, 18-day longest streak, 131 public repositories excluding this profile repository. Most common primary repository languages: TypeScript, JavaScript, and Python.](github-activity.svg)](https://github.com/cherry1027#js-contribution-activity-description)
 
 ## Selected projects
 
