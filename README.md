@@ -1,5 +1,5 @@
 <!-- profile-dashboard -->
-[![Sri Charan Varanasi – GitHub overview. Public GitHub activity through 20 Dec 2026. 341 contributions, 50 active days, 18-day longest streak, and 131 public repositories excluding this profile repo. Top primary languages by repository: TypeScript 88, JavaScript 10, Python 9.](https://raw.githubusercontent.com/cherry1027/cherry1027/main/github-activity.svg?v=5871bba34a77)](https://github.com/cherry1027#js-contribution-activity-description)
+[![Sri Charan Varanasi – GitHub overview. Public GitHub activity through 21 Dec 2026. 339 contributions, 50 active days, 18-day longest streak, and 131 public repositories excluding this profile repo. Top primary languages by repository: TypeScript 88, JavaScript 10, Python 9.](https://raw.githubusercontent.com/cherry1027/cherry1027/main/github-activity.svg?v=5b2e13b2d33a)](https://github.com/cherry1027#js-contribution-activity-description)
 
 I work on AI data pipelines and machine learning reliability. I contribute to an AI data pipelines project with Hewlett Packard Enterprise. I spent one year and two months as a Software Engineer at DigitAI and worked on machine learning and IoT at Vocify AB.
 

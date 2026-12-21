@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="649" viewBox="0 0 900 649" role="img" aria-labelledby="overview-title overview-desc">
   <title id="overview-title">Sri Charan Varanasi – GitHub overview</title>
-  <desc id="overview-desc">Public GitHub activity through 20 Dec 2026. 341 contributions, 50 active days, 18-day longest streak, and 131 public repositories excluding this profile repo. Top primary languages by repository: TypeScript 88, JavaScript 10, Python 9.</desc>
+  <desc id="overview-desc">Public GitHub activity through 21 Dec 2026. 339 contributions, 50 active days, 18-day longest streak, and 131 public repositories excluding this profile repo. Top primary languages by repository: TypeScript 88, JavaScript 10, Python 9.</desc>
   <defs>
     <radialGradient id="background" cx="3%" cy="3%" r="94%">
       <stop offset="0%" stop-color="#112a23" />
@@ -25,7 +25,7 @@
   <path d="M42 220 L857 220" fill="none" stroke="#2b5949" />
   <path d="M313 245 L313 311" fill="none" stroke="#2b5949" />
   <path d="M586 245 L586 311" fill="none" stroke="#2b5949" />
-  <text x="43" y="281" fill="#eaf4ef" font-family="system-ui, sans-serif" font-size="47" font-weight="700" text-anchor="start" id="contribution-count">341</text>
+  <text x="43" y="281" fill="#eaf4ef" font-family="system-ui, sans-serif" font-size="47" font-weight="700" text-anchor="start" id="contribution-count">339</text>
   <text x="44" y="307" fill="#a0b5af" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">Contributions</text>
   <text x="341" y="281" fill="#eaf4ef" font-family="system-ui, sans-serif" font-size="47" font-weight="700" text-anchor="start" id="active-day-count">50</text>
   <text x="342" y="307" fill="#a0b5af" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">Active days</text>
@@ -33,7 +33,7 @@
   <text x="614" y="307" fill="#a0b5af" font-family="system-ui, sans-serif" font-size="16" font-weight="400" text-anchor="start">Longest streak</text>
   <path d="M42 331 L857 331" fill="none" stroke="#2b5949" />
   <text x="43" y="364" fill="#eaf4ef" font-family="system-ui, sans-serif" font-size="21" font-weight="700" text-anchor="start">Contribution activity</text>
-  <text x="856" y="364" fill="#a0b5af" font-family="system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="end" id="calendar-dates">21 Dec 2025 – 20 Dec 2026</text>
+  <text x="856" y="364" fill="#a0b5af" font-family="system-ui, sans-serif" font-size="13" font-weight="400" text-anchor="end" id="calendar-dates">21 Dec 2025 – 21 Dec 2026</text>
   <g transform="translate(5 195)" id="calendar-tiles">
     <polygon points="85.0,222.0 97.2,222.5 92.3,229.0 80.1,228.5" fill="#263544" />
     <polygon points="74.5,232.2 86.8,232.7 86.8,236.7 74.5,236.2" fill="#1b4932" />
@@ -500,6 +500,7 @@
     <polygon points="829.1,251.9 841.3,252.4 841.3,264.4 829.1,263.9" fill="#237b49" />
     <polygon points="846.2,245.9 841.3,252.4 841.3,264.4 846.2,257.9" fill="#275f3b" />
     <polygon points="834.0,245.4 846.2,245.9 841.3,252.4 829.1,251.9" fill="#34b46e" />
+    <polygon points="828.5,265.0 840.7,265.5 835.8,272.0 823.6,271.5" fill="#263544" />
   </g>
   <text x="43" y="535" fill="#a0b5af" font-family="system-ui, sans-serif" font-size="12" font-weight="400" text-anchor="start" id="public-repo-count">131 public repositories · excludes this profile repo</text>
   <text x="858" y="535" fill="#a0b5af" font-family="system-ui, sans-serif" font-size="12" font-weight="400" text-anchor="end">GitHub contribution intensity</text>
